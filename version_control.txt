@@ -1,1 +1,2 @@
 "Git Š un sistema di controllo di versione" 
+"Modifica temporanea" 
